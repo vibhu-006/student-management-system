@@ -16,7 +16,7 @@ public class Student {
 
     public void displayDetails() {
         System.out.println("Student ID: " + id);
-        System.out.println("Student Name: " + name);
+        //System.out.println("Student Name: " + name);
         System.out.println("Age: " + age);
         System.out.println("Course: " + course);
     }
