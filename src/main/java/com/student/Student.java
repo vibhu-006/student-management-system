@@ -22,6 +22,12 @@ public class Student {
         System.out.println("Age: " + age);
         System.out.println("Course: " + course);
     }
+    public void testIssue() {
+    int number = 10;
+    System.out.println(number);
+    System.out.println(number);
+    System.out.println(number);
+}
 
    public static void main(String[] args) {
 
