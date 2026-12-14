@@ -23,16 +23,21 @@ public class Student {
         System.out.println("Course: " + course);
     }
 
-    public static void main(String[] args) {
-        int a =10;
-        if(a=a){
-            System.out.print("FAhh");
-        }else{
-            System.out.print("fahFAhh");}
-            
+   public static void main(String[] args) {
 
-        Student s1 = new Student(101, "Rahul", 21, "Java");
-        s1.displayDetails();
+    int a = 10;
 
+    if (a == 10) {
+        System.out.println("FAhh");
+    } else {
+        System.out.println("fahFAhh");
     }
+
+    String studentName = null;
+    System.out.println(studentName.length());
+
+    Student s1 = new Student(101, "Rahul", 21, "Java");
+    s1.displayDetails();
+}
+    
 }
