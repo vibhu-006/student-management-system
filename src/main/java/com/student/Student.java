@@ -24,6 +24,12 @@ public class Student {
     }
 
     public static void main(String[] args) {
+        int a =10;
+        if(a=a){
+            System.out.print("FAhh");
+        }else{
+            System.out.print("fahFAhh");}
+            
 
         Student s1 = new Student(101, "Rahul", 21, "Java");
         s1.displayDetails();
